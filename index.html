@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0f0f0f">
   <meta name="description"
-    content="Hollow Mute — listen to Mosh Rattle and Unwind, find live shows, merch, and connect with the band.">
+    content="Hollow Mute is an independent punk and metal band from Las Vegas, Nevada. LOUD. FAST. VEGAS. Stream our music, shop merch, and find upcoming shows.">
   <title>Hollow Mute | Independent Las Vegas Punk & Metal Band</title>
 
   <meta property="og:type" content="website">
@@ -23,6 +23,34 @@
 
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://hollowmute.com/">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MusicGroup",
+  "@id": "https://hollowmute.com/#band",
+  "name": "Hollow Mute",
+  "url": "https://hollowmute.com/",
+  "description": "Independent punk and metal band from Las Vegas, Nevada.",
+  "genre": [
+    "Punk Rock",
+    "Metal",
+    "Spake Punk"
+  ],
+  "image": "https://hollowmute.com/assets/images/social.jpg",
+  "foundingLocation": {
+    "@type": "Place",
+    "name": "Las Vegas, Nevada, USA"
+  },
+  "sameAs": [
+    "https://www.instagram.com/hollowmute/",
+    "https://www.youtube.com/@hollowmute",
+    "https://hollowmute.bandcamp.com/"
+  ]
+}
+</script>
+
+  <link rel="icon" type="image/png" href="/assets/images/favicon.png">
 
   <link rel="icon" type="image/png" href="/assets/images/favicon.png">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
@@ -284,31 +312,79 @@
     }
 
     /* BEGIN TEMPORARY MOSHXMAS PROMOTION */
-    .merch-promo[hidden] { display: none !important; }
+    .merch-promo[hidden] {
+      display: none !important;
+    }
+
     .merch-promo {
       border: 1px solid var(--accent);
       background: #181818;
       padding: clamp(1rem, 4vw, 2rem);
       margin: 0 0 2.4rem;
     }
-    .merch-promo h2 { margin: .4rem 0; font-size: clamp(1.5rem, 5vw, 2.3rem); font-weight: 900; }
-    .merch-promo .promo-offer { font-size: clamp(1.2rem, 4vw, 1.8rem); font-weight: 900; margin: .5rem 0; }
-    .merch-promo .promo-code { font: bold 1.1rem monospace; user-select: all; }
-    .merch-promo .promo-actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .75rem; margin: 1rem 0; }
-    .merch-promo button, .merch-promo .promo-shop {
-      font: inherit; font-weight: 900; padding: .75rem 1rem; cursor: pointer;
-      border: 1px solid var(--line); background: #292929; color: var(--fg); text-decoration: none;
+
+    .merch-promo h2 {
+      margin: .4rem 0;
+      font-size: clamp(1.5rem, 5vw, 2.3rem);
+      font-weight: 900;
     }
-    .merch-promo .promo-shop { background: var(--fg); color: #111; }
-    .merch-promo button:hover, .merch-promo .promo-shop:hover { background: var(--accent); color: #111; }
-    .merch-promo .promo-expiry { color: var(--muted); font-size: .85rem; margin-bottom: 0; }
+
+    .merch-promo .promo-offer {
+      font-size: clamp(1.2rem, 4vw, 1.8rem);
+      font-weight: 900;
+      margin: .5rem 0;
+    }
+
+    .merch-promo .promo-code {
+      font: bold 1.1rem monospace;
+      user-select: all;
+    }
+
+    .merch-promo .promo-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: .75rem;
+      margin: 1rem 0;
+    }
+
+    .merch-promo button,
+    .merch-promo .promo-shop {
+      font: inherit;
+      font-weight: 900;
+      padding: .75rem 1rem;
+      cursor: pointer;
+      border: 1px solid var(--line);
+      background: #292929;
+      color: var(--fg);
+      text-decoration: none;
+    }
+
+    .merch-promo .promo-shop {
+      background: var(--fg);
+      color: #111;
+    }
+
+    .merch-promo button:hover,
+    .merch-promo .promo-shop:hover {
+      background: var(--accent);
+      color: #111;
+    }
+
+    .merch-promo .promo-expiry {
+      color: var(--muted);
+      font-size: .85rem;
+      margin-bottom: 0;
+    }
+
     /* END TEMPORARY MOSHXMAS PROMOTION */
   </style>
 </head>
 
 <body>
   <header class="hero">
-    <img src="/assets/images/header.jpg" alt="Hollow Mute">
+    <img src="/assets/images/header.jpg" alt="Hollow Mute — Las Vegas punk and metal band">
   </header>
   <main>
     <h1 class="tagline">LOUD. FAST. VEGAS.</h1>
